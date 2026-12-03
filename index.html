@@ -3,119 +3,142 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arwindh C N · Machine learning student</title>
-<meta name="description" content="Arwindh C N, computer science student at Amrita Vishwa Vidyapeetham. I build machine learning for messy, real-world data and check carefully whether it really works.">
+<title>Arwindh C N</title>
+<meta name="description" content="Arwindh C N, computer science student at Amrita Vishwa Vidyapeetham, Coimbatore. Machine learning projects: record matching, graph neural networks, drug-safety knowledge graph, Formula 1 data visualisation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <style>
 :root {
-  --bg: #FAFAF7;
-  --card: #FFFFFF;
-  --text: #1E2633;
-  --muted: #566273;
-  --line: #E3E6EA;
-  --accent: #2457C5;
-  --accent-soft: #E8EEFB;
-  --warm: #B4541A;
+  --bg: #FAFAF7; --card: #FFFFFF; --text: #1E2633; --muted: #5A6575; --line: #E2E5EA;
+  --blue: #2457C5; --blue-soft: #E7EEFB; --orange: #C35E1C; --orange-soft: #FBEDE3; --grey: #AEB6C1;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #12161D;
-    --card: #1A2029;
-    --text: #E8ECF1;
-    --muted: #A3AEBC;
-    --line: #2B3340;
-    --accent: #8CB0FF;
-    --accent-soft: #1F2B44;
-    --warm: #F2A65A;
+    --bg: #12161D; --card: #1A2029; --text: #E8ECF1; --muted: #A5B0BE; --line: #2C3441;
+    --blue: #86AAFF; --blue-soft: #1E2A43; --orange: #F2A65A; --orange-soft: #33261C; --grey: #5B6675;
   }
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font-family: Inter, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
-  font-size: 17px;
-  line-height: 1.6;
-}
-a { color: var(--accent); text-underline-offset: 3px; }
-a:hover { text-decoration-thickness: 2px; }
-.wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, system-ui, -apple-system, "Segoe UI", Arial, sans-serif; font-size: 17px; line-height: 1.6; }
+a { color: var(--blue); text-underline-offset: 3px; }
+img { max-width: 100%; display: block; }
+.wrap { max-width: 920px; margin: 0 auto; padding: 0 20px; }
 
 nav { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
-nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 12px; padding-bottom: 12px; flex-wrap: wrap; }
-nav .name { font-weight: 700; color: var(--text); text-decoration: none; }
+nav .wrap { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 12px; padding-bottom: 12px; flex-wrap: wrap; }
+nav b { font-weight: 700; }
 nav ul { list-style: none; display: flex; gap: 18px; margin: 0; padding: 0; flex-wrap: wrap; }
 nav ul a { color: var(--muted); text-decoration: none; font-size: 15px; font-weight: 500; }
-nav ul a:hover { color: var(--accent); }
 
-header.hero { padding: 64px 0 40px; }
-.hello { font-size: 15px; font-weight: 600; color: var(--accent); letter-spacing: 0.5px; margin: 0 0 8px; }
-h1 { font-size: 44px; line-height: 1.15; margin: 0 0 16px; letter-spacing: -0.5px; }
-.lead { font-size: 20px; color: var(--muted); max-width: 680px; margin: 0 0 20px; }
-.badges { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 24px; padding: 0; list-style: none; }
-.badges li { background: var(--accent-soft); color: var(--text); border-radius: 999px; padding: 4px 14px; font-size: 14px; font-weight: 500; }
-.buttons { display: flex; flex-wrap: wrap; gap: 12px; }
-.btn { display: inline-block; padding: 10px 18px; border-radius: 10px; font-weight: 600; font-size: 15px; text-decoration: none; border: 1px solid var(--line); color: var(--text); background: var(--card); overflow-wrap: anywhere; }
-.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.hero { display: grid; grid-template-columns: 200px 1fr; gap: 36px; align-items: center; padding: 56px 0 40px; }
+.hero img { width: 200px; height: 200px; border-radius: 24px; object-fit: cover; }
+.hero h1 { font-size: 40px; line-height: 1.15; margin: 0 0 12px; }
+.hero p { margin: 0 0 12px; font-size: 18px; }
+.hero .status { color: var(--muted); font-size: 16px; }
+.buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.btn { display: inline-block; padding: 9px 16px; border-radius: 10px; font-weight: 600; font-size: 15px; text-decoration: none; border: 1px solid var(--line); color: var(--text); background: var(--card); overflow-wrap: anywhere; }
+.btn.main { background: var(--blue); border-color: var(--blue); color: var(--bg); }
 
 section { padding: 40px 0; border-top: 1px solid var(--line); }
-h2 { font-size: 30px; margin: 0 0 6px; letter-spacing: -0.3px; }
-.sub { color: var(--muted); margin: 0 0 28px; }
-h3 { font-size: 22px; line-height: 1.3; margin: 0 0 6px; }
+h2 { font-size: 30px; margin: 0 0 8px; }
+.intro { color: var(--muted); margin: 0 0 28px; }
+h3 { font-size: 24px; line-height: 1.3; margin: 0 0 8px; }
+h4 { font-size: 16px; margin: 0 0 10px; }
 
-.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-.stat { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
-.stat .num { font-size: 32px; font-weight: 700; color: var(--accent); line-height: 1.1; }
-.stat p { margin: 8px 0 0; color: var(--muted); font-size: 15px; }
-
-.project { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 28px; margin-bottom: 24px; }
-.kicker { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; color: var(--warm); margin: 0 0 6px; }
-.oneline { color: var(--muted); margin: 0 0 18px; font-size: 18px; }
-.parts { display: grid; grid-template-columns: 150px 1fr; gap: 10px 20px; margin: 0 0 18px; }
-.parts dt { font-weight: 600; }
-.parts dd { margin: 0; }
-.tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; padding: 0; list-style: none; }
-.tags li { border: 1px solid var(--line); border-radius: 8px; padding: 2px 10px; font-size: 13px; color: var(--muted); }
+.project { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 28px; margin-bottom: 28px; }
+.tag { display: inline-block; font-size: 13px; font-weight: 600; color: var(--orange); background: var(--orange-soft); border-radius: 999px; padding: 2px 12px; margin-bottom: 10px; }
+.project > p { margin: 0 0 16px; }
+.facts { margin: 0 0 16px; padding-left: 20px; }
+.facts li { margin-bottom: 6px; }
+.tools { color: var(--muted); font-size: 14px; margin: 0 0 12px; }
 .links { display: flex; flex-wrap: wrap; gap: 18px; font-weight: 600; font-size: 15px; }
-.note { font-size: 14px; color: var(--muted); margin: 12px 0 0; }
+.small { font-size: 14px; color: var(--muted); }
 
-.steps { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 14px; }
-.steps li { display: grid; grid-template-columns: 44px 1fr; gap: 14px; align-items: start; }
-.steps .dot { width: 44px; height: 44px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-weight: 700; display: flex; align-items: center; justify-content: center; }
-.steps .when { font-size: 13px; font-weight: 600; color: var(--muted); }
-.steps p { margin: 2px 0 0; }
+/* visual blocks */
+.visuals { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 0 0 18px; }
+.panel { border: 1px solid var(--line); border-radius: 14px; padding: 18px; background: var(--bg); }
+.panel.full { grid-column: 1 / -1; }
+.panel .small { margin: 10px 0 0; }
+
+/* bar charts (all start at zero) */
+.bars { display: grid; gap: 10px; }
+.bar-row { display: grid; grid-template-columns: 120px 1fr; gap: 10px; align-items: center; font-size: 14px; }
+.bar-row .name { color: var(--muted); }
+.track { position: relative; height: 28px; }
+.fill { height: 28px; border-radius: 6px; background: var(--blue); display: flex; align-items: center; justify-content: flex-end; }
+.fill.grey { background: var(--grey); }
+.fill.orange { background: var(--orange); }
+.fill span { font-weight: 700; font-size: 13px; padding: 0 8px; color: var(--bg); white-space: nowrap; }
+.fill.tiny span { position: absolute; left: calc(var(--w) + 6px); color: var(--text); padding: 0; line-height: 28px; }
+.limit { position: absolute; top: -4px; bottom: -4px; border-left: 2px dashed var(--orange); }
+.limit-label { font-size: 12px; color: var(--orange); font-weight: 600; }
+
+/* record-matching example */
+.records { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: center; }
+.record { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: 14px; background: var(--card); }
+.record b { display: block; }
+.same { font-weight: 700; color: var(--blue); font-size: 22px; text-align: center; }
+
+/* journey steps */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 0 0 18px; }
+.step { border: 1px solid var(--line); border-radius: 14px; padding: 16px; background: var(--bg); }
+.step .num { display: inline-flex; width: 32px; height: 32px; border-radius: 50%; background: var(--blue-soft); color: var(--blue); font-weight: 700; align-items: center; justify-content: center; margin-bottom: 8px; }
+.step .when { display: block; font-size: 13px; color: var(--muted); font-weight: 600; }
+.step p { margin: 6px 0 0; font-size: 15px; }
+.score { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; text-align: center; }
+.score div { border: 1px solid var(--line); border-radius: 12px; padding: 12px 6px; background: var(--card); }
+.score b { display: block; font-size: 24px; }
+.score span { font-size: 13px; color: var(--muted); }
+
+/* diagrams */
+svg { width: 100%; height: auto; display: block; }
+.d-node { fill: var(--card); stroke: var(--blue); stroke-width: 2; }
+.d-node.alt { stroke: var(--orange); }
+.d-text { fill: var(--text); font: 600 15px Inter, Arial, sans-serif; }
+.d-count { fill: var(--muted); font: 500 12px Inter, Arial, sans-serif; }
+.d-edge { stroke: var(--grey); stroke-width: 2; fill: none; }
+.d-label { fill: var(--muted); font: 500 12px Inter, Arial, sans-serif; paint-order: stroke; stroke: var(--bg); stroke-width: 5px; }
+
+/* F1 */
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 0 0 18px; }
+.shots figure { margin: 0; }
+.shots img { border: 1px solid var(--line); border-radius: 12px; }
+.shots figcaption { font-size: 14px; color: var(--muted); margin-top: 6px; }
+.bigs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 0 0 18px; }
+.bigs div { border: 1px solid var(--line); border-radius: 12px; padding: 14px; background: var(--bg); }
+.bigs b { display: block; font-size: 28px; color: var(--blue); line-height: 1.2; }
+.bigs span { font-size: 14px; color: var(--muted); }
 
 .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.mini { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
-.mini p { margin: 6px 0 10px; color: var(--muted); font-size: 15px; }
-.mini h3 { font-size: 18px; }
+.mini { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+.mini h4 { margin-bottom: 4px; }
+.mini p { margin: 0 0 8px; color: var(--muted); font-size: 15px; }
+
 .timeline { list-style: none; margin: 0; padding: 0; }
-.timeline li { display: grid; grid-template-columns: 130px 1fr; gap: 18px; padding: 14px 0; border-bottom: 1px solid var(--line); }
-.timeline li:last-child { border-bottom: none; }
-.timeline .when { color: var(--muted); font-size: 14px; font-weight: 600; padding-top: 3px; }
-.timeline h3 { font-size: 18px; margin: 0; }
-.timeline .where { color: var(--muted); font-size: 15px; margin: 0 0 4px; }
-.timeline p { margin: 0; }
-.skills { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.skills .mini strong { display: block; margin-bottom: 4px; }
+.timeline li { display: grid; grid-template-columns: 130px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.timeline li:last-child { border-bottom: 0; }
+.timeline .when { color: var(--muted); font-size: 14px; font-weight: 600; }
+.timeline p { margin: 2px 0 0; }
 
-.contact { background: var(--accent-soft); border-radius: 16px; padding: 28px; }
-.contact p { margin: 0 0 16px; }
-footer { padding: 28px 0 48px; color: var(--muted); font-size: 14px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0 0 18px; }
+.chips li { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 4px 12px; font-size: 14px; }
+.contact { background: var(--blue-soft); border-radius: 18px; padding: 28px; }
+.contact p { margin: 0 0 14px; }
+footer { padding: 24px 0 48px; color: var(--muted); font-size: 14px; }
 
-@media (max-width: 700px) {
+@media (max-width: 720px) {
   body { font-size: 16px; }
-  h1 { font-size: 32px; }
-  .lead { font-size: 18px; }
-  .stats, .grid2, .skills { grid-template-columns: 1fr; }
-  .parts { grid-template-columns: 1fr; gap: 2px; }
-  .parts dd { margin-bottom: 10px; }
-  .timeline li { grid-template-columns: 1fr; gap: 2px; }
+  .hero { grid-template-columns: 1fr; gap: 20px; padding-top: 36px; }
+  .hero img { width: 150px; height: 150px; }
+  .hero h1 { font-size: 32px; }
+  .visuals, .steps, .shots, .grid2, .bigs { grid-template-columns: 1fr; }
   .project { padding: 20px; }
+  .bar-row { grid-template-columns: 96px 1fr; }
+  .timeline li { grid-template-columns: 1fr; gap: 2px; }
+  .records { grid-template-columns: 1fr; }
+  .same { transform: rotate(90deg); }
 }
 </style>
 </head>
@@ -123,7 +146,7 @@ footer { padding: 28px 0 48px; color: var(--muted); font-size: 14px; }
 
 <nav>
   <div class="wrap">
-    <a class="name" href="#top">Arwindh C N</a>
+    <b>Arwindh C N</b>
     <ul>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#experience">Experience</a></li>
@@ -133,152 +156,254 @@ footer { padding: 28px 0 48px; color: var(--muted); font-size: 14px; }
   </div>
 </nav>
 
-<main id="top">
+<main>
 <div class="wrap">
 
 <header class="hero">
-  <p class="hello">HI, I'M ARWINDH</p>
-  <h1>I build machine learning for messy, real-world data, and I check carefully whether it really works.</h1>
-  <p class="lead">I'm a computer science student at Amrita Vishwa Vidyapeetham, Coimbatore. My favourite problems involve matching messy records, networks of connected things (graphs), and medical data, where a wrong answer matters.</p>
-  <ul class="badges">
-    <li>Open to ML internships</li>
-    <li>B.Tech CSE · graduating June 2028</li>
-    <li>CGPA 8.41 / 10</li>
-  </ul>
-  <div class="buttons">
-    <a class="btn primary" href="mailto:cb.sc.u4cse24207@cb.students.amrita.edu">Email me</a>
-    <a class="btn" href="https://github.com/ArwindhCN">GitHub</a>
-    <a class="btn" href="https://www.linkedin.com/in/arwindhcn">LinkedIn</a>
+  <img src="assets/arwindh.jpg" alt="Photo of Arwindh C N" width="200" height="200">
+  <div>
+    <h1>Hi, I'm Arwindh.</h1>
+    <p>I study computer science at Amrita Vishwa Vidyapeetham, Coimbatore. I build machine learning projects and test them honestly, including when the result is "it didn't work".</p>
+    <p class="status">B.Tech CSE, 2024–2028 · CGPA 8.41 · looking for an ML internship</p>
+    <div class="buttons">
+      <a class="btn main" href="mailto:cb.sc.u4cse24207@cb.students.amrita.edu">Email me</a>
+      <a class="btn" href="https://github.com/ArwindhCN">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/arwindhcn">LinkedIn</a>
+    </div>
   </div>
 </header>
 
-<section aria-labelledby="glance">
-  <h2 id="glance">At a glance</h2>
-  <p class="sub">Three numbers from my projects, explained in plain words.</p>
-  <div class="stats">
-    <div class="stat"><div class="num">0.979</div><p>Score in the Amazon ML Challenge 2026 for finding the same business across 10 million messy records (simple rules scored 0.799).</p></div>
-    <div class="stat"><div class="num">4,860</div><p>Model runs in my research testing when biology "maps" really help AI pick the right drug for each patient.</p></div>
-    <div class="stat"><div class="num">50,957</div><p>Items in my medical knowledge graph (drugs, genes, diseases) with 178,138 links between them.</p></div>
-  </div>
-</section>
+<section id="projects">
+  <h2>Projects</h2>
+  <p class="intro">Four main projects. Each has a picture of what it does and what came out of it.</p>
 
-<section id="projects" aria-labelledby="projects-h">
-  <h2 id="projects-h">Projects</h2>
-  <p class="sub">Each one in four parts: the problem, what I did, what happened, and what I learned.</p>
-
+  <!-- 1. Amazon -->
   <article class="project">
-    <p class="kicker">Competition · Amazon ML Challenge 2026 · team of 3</p>
-    <h3>Finding the same business across 10 million messy records</h3>
-    <p class="oneline">Like spotting that "Sri Ram Stores, MG Rd" and "SriRam Store, M.G. Road" are the same shop, but 10 million times.</p>
-    <dl class="parts">
-      <dt>The problem</dt>
-      <dd>Match 1.7 million businesses to every record of the same business among 10 million records from two other sources. Names had typos, abbreviations, reordered addresses and Indian-language scripts, and one test country never appeared in training.</dd>
-      <dt>What I did</dt>
-      <dd>My role: the pipeline, experiments and submissions, in 3 days on one 8 GB laptop. We built a five-step pipeline: first narrow the search to likely pairs, then score them with a fast LightGBM model and a fine-tuned MiniLM language model.</dd>
-      <dt>What happened</dt>
-      <dd>The score rose from 0.799 (hand-written rules) to <strong>0.979</strong> (macro F0.5, a score that punishes wrong matches twice as much as missed ones). A learned filter cut the pairs to check by 13 times (93.4M to 7.2M) with no loss in score, and a compact index cut peak memory from 8.6 GB to 3.7 GB.</dd>
-      <dt>What I learned</dt>
-      <dd>Measure every version. We kept nine versions with their scores, including what failed, and the error analysis told us where to work next.</dd>
-    </dl>
-    <ul class="tags"><li>Python</li><li>LightGBM</li><li>PyTorch</li><li>Transformers</li><li>Entity resolution</li></ul>
+    <span class="tag">Amazon ML Challenge 2026 · team of 3</span>
+    <h3>Finding the same business in 10 million messy records</h3>
+    <p>We had 1.7 million businesses and 10 million records from two other sources. The job: find every record that belongs to each business, even when it is written differently. I worked on the pipeline, the experiments and the submissions, in 3 days on one 8 GB laptop.</p>
+
+    <div class="visuals">
+      <div class="panel full">
+        <h4>The problem in one picture</h4>
+        <div class="records">
+          <div class="record"><b>Sri Ram Stores</b>12, MG Road, Coimbatore</div>
+          <div class="same" aria-hidden="true">=</div>
+          <div class="record"><b>SriRam Store</b>M.G. Rd 12, CBE</div>
+        </div>
+        <p class="small">Same shop, written two ways (made-up example). Real records also had typos, Indian-language scripts and a country never seen in training.</p>
+      </div>
+
+      <div class="panel">
+        <h4>Score (higher is better)</h4>
+        <div class="bars">
+          <div class="bar-row"><span class="name">Simple rules</span><div class="track"><div class="fill grey" style="width:79.9%"><span>0.799</span></div></div></div>
+          <div class="bar-row"><span class="name">First ML model</span><div class="track"><div class="fill" style="width:95.3%"><span>0.953</span></div></div></div>
+          <div class="bar-row"><span class="name">Final (v8)</span><div class="track"><div class="fill" style="width:97.9%"><span>0.979</span></div></div></div>
+        </div>
+        <p class="small">Macro F0.5: it counts a wrong match as twice as bad as a missed one. We kept 9 versions, each one measured.</p>
+      </div>
+
+      <div class="panel">
+        <h4>Doing less work, using less memory</h4>
+        <div class="bars">
+          <div class="bar-row"><span class="name">Pairs before</span><div class="track"><div class="fill grey" style="width:100%"><span>93.4M</span></div></div></div>
+          <div class="bar-row"><span class="name">Pairs after filter</span><div class="track"><div class="fill tiny" style="--w:7.7%; width:7.7%"><span>7.2M (13× fewer)</span></div></div></div>
+          <div class="bar-row"><span class="name">Memory before</span><div class="track"><div class="fill grey" style="width:86%"><span>8.6 GB</span></div><div class="limit" style="left:80%"></div></div></div>
+          <div class="bar-row"><span class="name">Memory after</span><div class="track"><div class="fill" style="width:37%"><span>3.7 GB</span></div><div class="limit" style="left:80%"></div></div></div>
+        </div>
+        <p class="small"><span class="limit-label">Dashed line = the laptop's 8 GB.</span> A learned filter cut the pairs to check with no loss in score; a compact index made it fit in memory.</p>
+      </div>
+    </div>
+
+    <p class="tools">Python · LightGBM · PyTorch · fine-tuned MiniLM (a small language model) · Parquet</p>
     <div class="links"><a href="https://github.com/ArwindhCN/amazon-ml-2026-entity-resolution">Code and experiment log ↗</a></div>
   </article>
 
+  <!-- 2. Drug journey -->
   <article class="project">
-    <p class="kicker">Internship → research · June 2026 to now</p>
+    <span class="tag">Internship → research · June 2026 to now</span>
     <h3>Can AI pick the right drug for each patient, and explain why?</h3>
-    <p class="oneline">One journey: an internship project, an honest audit, and the research it led to.</p>
-    <ol class="steps">
-      <li><span class="dot">1</span><div><span class="when">Internship · June – July 2026 · team project</span><p>Our team built a graph neural network (an AI that learns from a network of connected things) over patients, drugs, genes and diseases, to rank five obesity drugs. In an early version I audited the training answers for five biases, for example hand-written scores that put one drug first for everyone, and replaced them with scores from clinical-trial results. The final team model matched the clinical guidelines in 4 of 4 patient groups; a simpler model (XGBoost) reached 89.7%.</p></div></li>
-      <li><span class="dot">2</span><div><span class="when">Audit · October 2026</span><p>A perfect score is a reason to look harder. A simple lookup table that gives every patient their group's usual answer also scored 4 of 4, so the model wasn't really choosing per patient. We also fixed hidden leaks and a model that ignored patients' lab values. The bigger lesson: real data can't check a personal drug prediction, because each patient only ever takes one drug.</p></div></li>
-      <li><span class="dot">3</span><div><span class="when">Research · October 2026 to now · with a co-author</span><p>So we built a simulator where we know the right answer for every patient: real health data of 3,431 US adults plus made-up genes whose effects we chose. In 4,860 pre-planned model runs, a correct gene map cut errors by up to 18%, but only with 5,000 or more patients; trusted blindly, an irrelevant map raised errors by up to 47.5%. A second study checked the AI's per-patient reasons: with little data, 22–88% of them were false.</p></div></li>
-    </ol>
-    <ul class="tags"><li>PyTorch Geometric</li><li>Graph neural networks</li><li>Causal ML</li><li>EconML</li><li>XGBoost</li></ul>
+    <p>This started as my internship project and turned into research. The short version: our model looked perfect, I found out why it wasn't, and that question became two research studies.</p>
+
+    <div class="steps">
+      <div class="step"><span class="num">1</span><span class="when">Internship · Jun–Jul 2026 · team</span><p>We built a graph neural network to rank five obesity drugs for each patient. Early on, I found five biases in our training answers and replaced hand-written scores with scores from clinical trials.</p></div>
+      <div class="step"><span class="num">2</span><span class="when">Audit · Oct 2026</span><p>The final model matched the guidelines in 4 of 4 patient groups. But a plain lookup table did too. The model wasn't choosing per patient, and real data can't check that anyway: each patient takes only one drug.</p></div>
+      <div class="step"><span class="num">3</span><span class="when">Research · Oct 2026 to now · with a co-author</span><p>So we built a simulator where we know the right answer for every patient, and tested when gene maps help, and whether the AI's reasons are true. Two papers are in draft.</p></div>
+    </div>
+
+    <div class="visuals">
+      <div class="panel full">
+        <h4>What the model reads: a network of connected things</h4>
+        <svg viewBox="0 0 860 150" role="img" aria-label="Diagram: a patient has a disease; genes are linked to the disease; genes interact with other genes; a drug targets genes.">
+          <path class="d-edge" d="M170 75 H260"/><path class="d-edge" d="M400 75 H480"/><path class="d-edge" d="M690 75 H620"/>
+          <path class="d-edge" d="M550 50 C 520 6, 600 6, 570 50"/>
+          <rect class="d-node" x="30" y="45" width="140" height="60" rx="12"/><text class="d-text" x="100" y="80" text-anchor="middle">Patient</text>
+          <rect class="d-node" x="260" y="45" width="140" height="60" rx="12"/><text class="d-text" x="330" y="80" text-anchor="middle">Disease</text>
+          <rect class="d-node" x="480" y="45" width="140" height="60" rx="12"/><text class="d-text" x="550" y="80" text-anchor="middle">Gene</text>
+          <rect class="d-node alt" x="690" y="45" width="140" height="60" rx="12"/><text class="d-text" x="760" y="80" text-anchor="middle">Drug</text>
+          <text class="d-label" x="215" y="67" text-anchor="middle">has</text>
+          <text class="d-label" x="440" y="67" text-anchor="middle">linked to</text>
+          <text class="d-label" x="655" y="67" text-anchor="middle">targets</text>
+          <text class="d-label" x="560" y="16" text-anchor="middle">genes work together</text>
+          <text class="d-count" x="100" y="128" text-anchor="middle">5,605 patient rows</text>
+          <text class="d-count" x="550" y="128" text-anchor="middle">18,570 genes · 908K links</text>
+          <text class="d-count" x="760" y="128" text-anchor="middle">5 obesity drugs</text>
+        </svg>
+        <p class="small">The patients were synthetic (computer-generated), not real people.</p>
+      </div>
+
+      <div class="panel full">
+        <h4>The catch I found in the audit</h4>
+        <div class="score">
+          <div><b>100%</b><span>Our graph neural network</span></div>
+          <div><b>100%</b><span>A lookup table (same answer for everyone in a group)</span></div>
+          <div><b>89.7%</b><span>A simpler model (XGBoost)</span></div>
+        </div>
+        <p class="small">Share of test patients whose top drug matched the trial-based guideline for their group. If a lookup table scores the same, the model isn't personalising.</p>
+      </div>
+
+      <div class="panel">
+        <h4>Research: a correct gene map only helps with enough data</h4>
+        <div class="bars">
+          <div class="bar-row"><span class="name">1,000 patients</span><div class="track"><div class="fill tiny" style="--w:1%; width:1%"><span>0.2% better</span></div></div></div>
+          <div class="bar-row"><span class="name">5,000</span><div class="track"><div class="fill" style="width:47%"><span>9.4%</span></div></div></div>
+          <div class="bar-row"><span class="name">20,000</span><div class="track"><div class="fill" style="width:91%"><span>18.2%</span></div></div></div>
+        </div>
+        <p class="small">How much a correct map cut the error (scale 0–20%). With little data, random noise hid the gene effects.</p>
+      </div>
+
+      <div class="panel">
+        <h4>Research: wrong reasons shrink with more data</h4>
+        <div class="bars">
+          <div class="bar-row"><span class="name">1,000 patients</span><div class="track"><div class="fill orange" style="width:97%"><span>48.6% false</span></div></div></div>
+          <div class="bar-row"><span class="name">5,000</span><div class="track"><div class="fill orange tiny" style="--w:14%; width:14%"><span>7.1%</span></div></div></div>
+          <div class="bar-row"><span class="name">20,000</span><div class="track"><div class="fill orange tiny" style="--w:4%; width:4%"><span>1.9%</span></div></div></div>
+        </div>
+        <p class="small">Share of the AI's "because of gene X" reasons that were false, averaged over the three simple test worlds (scale 0–50%).</p>
+      </div>
+    </div>
+
+    <p class="tools">PyTorch Geometric · graph neural networks · XGBoost · EconML · causal machine learning</p>
     <div class="links"><a href="https://github.com/ArwindhCN/gene-prior-hte-research">Research code and paper drafts ↗</a></div>
-    <p class="note">All patients and genes in this work are synthetic or simulated. It tests AI methods; it doesn't say which drug is better for a real person. Both research papers are drafts in preparation.</p>
+    <p class="small">All patients and genes here are synthetic or simulated. This tests AI methods; it does not say which drug is better for a real person.</p>
   </article>
 
+  <!-- 3. BioPrecision -->
   <article class="project">
-    <p class="kicker">Project · research prototype</p>
-    <h3>BioPrecision-AI: drug-safety checks with a reason for every alert</h3>
-    <p class="oneline">Give it a patient's medicines, conditions and gene variants; it flags the risks and shows why.</p>
-    <dl class="parts">
-      <dt>The problem</dt>
-      <dd>A prescriber needs to see dangerous drug combinations and conditions that rule a drug out, and trust the warning.</dd>
-      <dt>What I did</dt>
-      <dd>Combined six public medical datasets (PharmGKB, Reactome, UniProt, SIDER, DGIdb, FDA labels) into one Neo4j graph database, and wrote a rule engine that follows links in the graph to explain each warning. A FastAPI service feeds a React dashboard.</dd>
-      <dt>What happened</dt>
-      <dd>A graph of 50,957 items and 178,138 links with no disconnected items. It flags drug–drug interactions, contraindications, too many drugs at once, duplicate therapy, gene-related risks and side-effect risks. 10 of 10 tests pass.</dd>
-      <dt>What I learned</dt>
-      <dd>For safety, simple rules you can explain beat a black box. The Random Forest included is only a placeholder trained on synthetic data until real patient data exists.</dd>
-    </dl>
-    <ul class="tags"><li>Neo4j</li><li>Cypher</li><li>FastAPI</li><li>React</li><li>scikit-learn</li></ul>
-    <div class="links"><a href="https://github.com/ArwindhCN/BioPrecision-AI">Code and audit reports ↗</a></div>
+    <span class="tag">Project · research prototype</span>
+    <h3>BioPrecision-AI: drug-safety warnings with a reason</h3>
+    <p>You give it a patient's medicines, illnesses and gene variants. It warns about risky combinations, and shows the chain of facts behind each warning.</p>
+
+    <div class="visuals">
+      <div class="panel full">
+        <h4>The knowledge graph: 50,957 items, 178,138 links, built from six public sources</h4>
+        <svg viewBox="0 0 800 380" role="img" aria-label="Knowledge graph map: drugs target genes, genes are linked to diseases, drugs can be ruled out for diseases, drugs have side effects, genes make proteins, genes have variants, genes are part of pathways, and evidence supports gene and variant links.">
+          <path class="d-edge" d="M150 205 L410 205"/>
+          <path class="d-edge" d="M470 185 L470 92"/>
+          <path class="d-edge" d="M150 185 L410 85"/>
+          <path class="d-edge" d="M90 185 L90 92"/>
+          <path class="d-edge" d="M530 195 L650 128"/>
+          <path class="d-edge" d="M530 215 L650 282"/>
+          <path class="d-edge" d="M420 225 L300 318"/>
+          <path class="d-edge" d="M480 225 L530 318"/>
+          <path class="d-edge" d="M670 302 L600 330"/>
+          <rect class="d-node alt" x="30" y="185" width="120" height="44" rx="10"/><text class="d-text" x="90" y="206" text-anchor="middle">Drug</text><text class="d-count" x="90" y="222" text-anchor="middle">5</text>
+          <rect class="d-node" x="30" y="48" width="120" height="44" rx="10"/><text class="d-text" x="90" y="75" text-anchor="middle">Side effect</text>
+          <rect class="d-node" x="410" y="48" width="120" height="44" rx="10"/><text class="d-text" x="470" y="69" text-anchor="middle">Disease</text><text class="d-count" x="470" y="85" text-anchor="middle">756</text>
+          <rect class="d-node" x="410" y="185" width="120" height="44" rx="10"/><text class="d-text" x="470" y="206" text-anchor="middle">Gene</text><text class="d-count" x="470" y="222" text-anchor="middle">19,945</text>
+          <rect class="d-node" x="650" y="106" width="120" height="44" rx="10"/><text class="d-text" x="710" y="133" text-anchor="middle">Protein</text>
+          <rect class="d-node" x="650" y="262" width="120" height="44" rx="10"/><text class="d-text" x="710" y="283" text-anchor="middle">Variant</text><text class="d-count" x="710" y="299" text-anchor="middle">2,686</text>
+          <rect class="d-node" x="180" y="318" width="120" height="44" rx="10"/><text class="d-text" x="240" y="345" text-anchor="middle">Pathway</text>
+          <rect class="d-node" x="480" y="318" width="120" height="44" rx="10"/><text class="d-text" x="540" y="345" text-anchor="middle">Evidence</text>
+          <text class="d-label" x="280" y="198" text-anchor="middle">targets</text>
+          <text class="d-label" x="470" y="142" text-anchor="middle">linked to</text>
+          <text class="d-label" x="250" y="132" text-anchor="middle">ruled out for</text>
+          <text class="d-label" x="90" y="142" text-anchor="middle">side effect</text>
+          <text class="d-label" x="600" y="152" text-anchor="middle">makes</text>
+          <text class="d-label" x="600" y="262" text-anchor="middle">has variant</text>
+          <text class="d-label" x="345" y="278" text-anchor="middle">part of</text>
+          <text class="d-label" x="520" y="280" text-anchor="middle">evidence</text>
+        </svg>
+        <p class="small">Sources: PharmGKB, Reactome, UniProt, SIDER, DGIdb and FDA drug labels. No item is left unconnected.</p>
+      </div>
+    </div>
+
+    <ul class="facts">
+      <li>Warns about: drug–drug interactions, drugs ruled out by an illness, too many drugs at once, two drugs doing the same job, gene-related risks and side effects.</li>
+      <li>Rules you can explain, not a black box: each warning shows the path in the graph that caused it. 10 of 10 tests pass.</li>
+      <li>It also has a small Random Forest model, trained only on synthetic data, as a placeholder until real data exists.</li>
+    </ul>
+    <p class="tools">Neo4j · Cypher · FastAPI · React · scikit-learn</p>
+    <div class="links"><a href="https://github.com/ArwindhCN/BioPrecision-AI">Code and reports ↗</a></div>
   </article>
 
+  <!-- 4. F1 -->
   <article class="project">
-    <p class="kicker">Course project · data visualisation</p>
+    <span class="tag">Course project · data visualisation</span>
     <h3>Learning Formula 1 from the data alone</h3>
-    <p class="oneline">I didn't follow F1, so I picked it to learn a new subject purely from data.</p>
-    <dl class="parts">
-      <dt>The problem</dt>
-      <dd>Turn 10 seasons of race data (209 races, 227,123 laps, 7,544 pit stops) into answers a newcomer can understand.</dd>
-      <dt>What I did</dt>
-      <dd>Built an interactive Plotly dashboard, a 14-step Tableau Public story with click-to-filter dashboards, a report and slides. A checker traces every number back to the code that computed it.</dd>
-      <dt>What happened</dt>
-      <dd>Starting position explains 56% of where a driver finishes, and pole position wins 53% of the time. Drivers who pit early lose about 4 places straight away. The report and the Tableau story also show how a cut-off chart axis can exaggerate a gap.</dd>
-      <dt>What I learned</dt>
-      <dd>Good charts answer one question each, and every number should be traceable.</dd>
-    </dl>
-    <ul class="tags"><li>Python</li><li>pandas</li><li>Plotly</li><li>Tableau</li><li>Seaborn</li></ul>
+    <p>I didn't follow F1, so I picked it to learn a new subject purely from data: 10 seasons, 209 races, 227,123 laps and 7,544 pit stops.</p>
+
+    <div class="shots">
+      <figure>
+        <a href="https://public.tableau.com/app/profile/arwindh.c.n/viz/F1_Dashboard_17938248252640/HowF1works"><img src="assets/f1-tableau-story.jpg" alt="Tableau story 'How F1 works': a world map of circuits and charts of wins by starting position and points by finishing position" loading="lazy" width="1200" height="821"></a>
+        <figcaption>Tableau story: 14 steps explaining how a race works.</figcaption>
+      </figure>
+      <figure>
+        <a href="https://arwindhcn.github.io/f1-dashboard/"><img src="assets/f1-dashboard.jpg" alt="Interactive Plotly dashboard with filters, headline numbers and a lap-by-lap position chart of the 2016 Chinese Grand Prix" loading="lazy" width="900" height="780"></a>
+        <figcaption>Interactive dashboard: filter by season, team, driver or circuit.</figcaption>
+      </figure>
+    </div>
+
+    <div class="bigs">
+      <div><b>53%</b><span>of races are won from pole position</span></div>
+      <div><b>56%</b><span>of a driver's finish is explained by where they start</span></div>
+      <div><b>~4 places</b><span>lost right away by drivers who pit early</span></div>
+    </div>
+    <p class="tools">Python · pandas · Tableau · Plotly · Seaborn · every number traced back to the code that computed it</p>
     <div class="links">
-      <a href="https://arwindhcn.github.io/f1-dashboard/">Live dashboard ↗</a>
       <a href="https://public.tableau.com/app/profile/arwindh.c.n/viz/F1_Dashboard_17938248252640/HowF1works">Tableau story ↗</a>
+      <a href="https://arwindhcn.github.io/f1-dashboard/">Live dashboard ↗</a>
       <a href="https://github.com/ArwindhCN/f1-performance-analytics">Code and report ↗</a>
     </div>
   </article>
 
-  <h2 style="font-size:22px; margin-top:36px;">Smaller projects</h2>
-  <p class="sub">Side builds and coursework.</p>
+  <h3 style="margin-top:36px;">Smaller projects</h3>
   <div class="grid2">
-    <div class="mini"><h3>zsh-next</h3><p>Guesses the next terminal command you'll type, from your own history. Answers in about 1 millisecond using only standard Python.</p><a href="https://github.com/ArwindhCN/zsh-next">On GitHub ↗</a></div>
-    <div class="mini"><h3>NitroStack</h3><p>Worked on a TypeScript framework for building AI-tool servers (MCP), including login, input checking and UI widgets.</p><a href="https://nitrostack.ai">nitrostack.ai ↗</a></div>
-    <div class="mini"><h3>ML capstone</h3><p>Malware detection from memory dumps and predicting superconductor temperatures, comparing ten model types with careful testing.</p><a href="https://github.com/ArwindhCN/ml_capstone_project">Notebooks ↗</a></div>
-    <div class="mini"><h3>my-ml-journey</h3><p>My learning log: 44 notebooks, from linear algebra and classical ML to neural networks and knowledge graphs.</p><a href="https://github.com/ArwindhCN/my-ml-journey">Notebooks ↗</a></div>
+    <div class="mini"><h4>zsh-next</h4><p>Guesses the next terminal command you'll type, from your own history, in about 1 millisecond.</p><a href="https://github.com/ArwindhCN/zsh-next">GitHub ↗</a></div>
+    <div class="mini"><h4>NitroStack</h4><p>Worked on a TypeScript framework for building AI-tool (MCP) servers.</p><a href="https://nitrostack.ai">nitrostack.ai ↗</a></div>
+    <div class="mini"><h4>ML capstone</h4><p>Malware detection from memory dumps, and predicting superconductor temperatures with ten model types.</p><a href="https://github.com/ArwindhCN/ml_capstone_project">Notebooks ↗</a></div>
+    <div class="mini"><h4>my-ml-journey</h4><p>My learning log: 44 notebooks, from linear algebra to neural networks and knowledge graphs.</p><a href="https://github.com/ArwindhCN/my-ml-journey">Notebooks ↗</a></div>
   </div>
 </section>
 
-<section id="experience" aria-labelledby="exp-h">
-  <h2 id="exp-h">Experience</h2>
-  <p class="sub">Most recent first.</p>
+<section id="experience">
+  <h2>Experience</h2>
   <ul class="timeline">
-    <li><span class="when">Oct 2026 – now</span><div><h3>Research, with a co-author</h3><p class="where">Follow-up to the internship</p><p>Two studies on when gene networks help AI estimate each patient's drug benefit, and whether the AI's reasons are true. Code and drafts are public.</p></div></li>
-    <li><span class="when">Sep 2026</span><div><h3>Head Student Coordinator</h3><p class="where">Gokulashtami 2026, Amrita Vishwa Vidyapeetham</p><p>Led student coordination for the campus-wide cultural festival.</p></div></li>
-    <li><span class="when">Jun – Jul 2026</span><div><h3>Machine Learning Intern, Graph Neural Networks</h3><p class="where">Amrita Vishwa Vidyapeetham, Coimbatore</p><p>Team project on drug ranking with a graph neural network (see "Can AI pick the right drug…" above).</p></div></li>
-    <li><span class="when">Jan 2026</span><div><h3>Co-Head, Security and Discipline</h3><p class="where">Anokha 2026, national techfest</p><p>Co-led security and volunteers for 5,500+ participants, 4,200+ visitors and 500+ student volunteers. <a href="certificates/anokha-2026.pdf">Certificate ↗</a></p></div></li>
-    <li><span class="when">May – Aug 2025</span><div><h3>Team Lead and Student Researcher</h3><p class="where">Live-in-Labs®, Amrita Vishwa Vidyapeetham</p><p>Led a team doing field research on water access in coastal Tamil Nadu: data collection and community interviews. The study became a conference publication.</p></div></li>
+    <li><span class="when">Oct 2026 – now</span><div><b>Research, with a co-author</b><p>Two studies that grew out of my internship (see the drug project above). Code and drafts are public.</p></div></li>
+    <li><span class="when">Sep 2026</span><div><b>Head Student Coordinator</b>, Gokulashtami 2026<p>Led student coordination for Amrita's campus-wide cultural festival.</p></div></li>
+    <li><span class="when">Jun – Jul 2026</span><div><b>Machine Learning Intern, Graph Neural Networks</b>, Amrita Vishwa Vidyapeetham<p>Team project: drug ranking with a graph neural network.</p></div></li>
+    <li><span class="when">Jan 2026</span><div><b>Co-Head, Security and Discipline</b>, Anokha 2026 national techfest<p>5,500+ participants, 4,200+ visitors, 500+ student volunteers. <a href="certificates/anokha-2026.pdf">Certificate ↗</a></p></div></li>
+    <li><span class="when">May – Aug 2025</span><div><b>Team Lead and Student Researcher</b>, Live-in-Labs®<p>Field research on water access in coastal Tamil Nadu: data collection and community interviews. The study became a conference publication.</p></div></li>
   </ul>
 </section>
 
-<section id="skills" aria-labelledby="skills-h">
-  <h2 id="skills-h">Skills</h2>
-  <p class="sub">Each with where I used it.</p>
-  <div class="skills">
-    <div class="mini"><strong>Machine learning</strong>scikit-learn, LightGBM, XGBoost, EconML<p>Amazon pipeline, internship baseline, research</p></div>
-    <div class="mini"><strong>Deep learning and graphs</strong>PyTorch, PyTorch Geometric, Hugging Face Transformers<p>Graph neural network, fine-tuned MiniLM</p></div>
-    <div class="mini"><strong>Data and databases</strong>Python, pandas, NumPy, SQL, Neo4j, Parquet<p>10-million-record pipeline, knowledge graph</p></div>
-    <div class="mini"><strong>Visualisation</strong>Tableau, Plotly, Matplotlib, Seaborn<p>F1 dashboard and Tableau story</p></div>
-    <div class="mini"><strong>Apps and tools</strong>FastAPI, React, TypeScript, Git, Linux, Bash<p>BioPrecision-AI, NitroStack</p></div>
-    <div class="mini"><strong>Education</strong>B.Tech CSE, Amrita Vishwa Vidyapeetham<p>Graduating June 2028 · CGPA 8.41 / 10</p></div>
-  </div>
+<section id="skills">
+  <h2>Skills</h2>
+  <ul class="chips">
+    <li>Python</li><li>SQL</li><li>pandas</li><li>NumPy</li><li>scikit-learn</li><li>LightGBM</li><li>XGBoost</li>
+    <li>PyTorch</li><li>PyTorch Geometric</li><li>Hugging Face Transformers</li><li>EconML</li><li>Neo4j</li>
+    <li>Tableau</li><li>Plotly</li><li>Matplotlib</li><li>Seaborn</li><li>FastAPI</li><li>React</li><li>Git</li><li>Linux</li>
+  </ul>
+  <p class="small">Education: B.Tech Computer Science and Engineering, Amrita Vishwa Vidyapeetham, Coimbatore, graduating June 2028, CGPA 8.41 / 10.</p>
 </section>
 
-<section id="contact" aria-labelledby="contact-h">
+<section id="contact">
   <div class="contact">
-    <h2 id="contact-h">Let's talk</h2>
-    <p>I'm looking for machine learning internships where models have to work on real, messy data. Email is the fastest way to reach me.</p>
+    <h2>Contact</h2>
+    <p>I'm looking for a machine learning internship. Email is the quickest way to reach me.</p>
     <div class="buttons">
-      <a class="btn primary" href="mailto:cb.sc.u4cse24207@cb.students.amrita.edu">cb.sc.u4cse24207@cb.students.amrita.edu</a>
+      <a class="btn main" href="mailto:cb.sc.u4cse24207@cb.students.amrita.edu">cb.sc.u4cse24207@cb.students.amrita.edu</a>
       <a class="btn" href="https://github.com/ArwindhCN">GitHub</a>
       <a class="btn" href="https://www.linkedin.com/in/arwindhcn">LinkedIn</a>
     </div>
@@ -288,9 +413,7 @@ footer { padding: 28px 0 48px; color: var(--muted); font-size: 14px; }
 </div>
 </main>
 
-<footer>
-  <div class="wrap">© 2026 Arwindh C N · Numbers come from my project files and reports.</div>
-</footer>
+<footer><div class="wrap">© 2026 Arwindh C N · Numbers are from my project files and reports.</div></footer>
 
 </body>
 </html>
