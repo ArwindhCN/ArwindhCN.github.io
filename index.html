@@ -115,6 +115,7 @@ svg { width: 100%; height: auto; display: block; }
 .mini { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
 .mini h4 { margin-bottom: 4px; }
 .mini p { margin: 0 0 8px; color: var(--muted); font-size: 15px; }
+.grid2 > .mini:last-child:nth-child(odd) { grid-column: 1 / -1; }
 
 .timeline { list-style: none; margin: 0; padding: 0; }
 .timeline li { display: grid; grid-template-columns: 130px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
@@ -371,7 +372,6 @@ footer { padding: 24px 0 48px; color: var(--muted); font-size: 14px; }
   <h3 style="margin-top:36px;">Smaller projects</h3>
   <div class="grid2">
     <div class="mini"><h4>zsh-next</h4><p>Guesses the next terminal command you'll type, from your own history, in about 1 millisecond.</p><a href="https://github.com/ArwindhCN/zsh-next">GitHub ↗</a></div>
-    <div class="mini"><h4>NitroStack</h4><p>Worked on a TypeScript framework for building AI-tool (MCP) servers.</p><a href="https://nitrostack.ai">nitrostack.ai ↗</a></div>
     <div class="mini"><h4>ML capstone</h4><p>Malware detection from memory dumps, and predicting superconductor temperatures with ten model types.</p><a href="https://github.com/ArwindhCN/ml_capstone_project">Notebooks ↗</a></div>
     <div class="mini"><h4>my-ml-journey</h4><p>My learning log: 44 notebooks, from linear algebra to neural networks and knowledge graphs.</p><a href="https://github.com/ArwindhCN/my-ml-journey">Notebooks ↗</a></div>
   </div>
